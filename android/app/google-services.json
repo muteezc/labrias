@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423490079914",
+    "project_id": "lab-rias-app",
+    "storage_bucket": "lab-rias-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423490079914:android:8633f2e2371a136316d4d3",
+        "android_client_info": {
+          "package_name": "com.labrias.lab_rias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpo5snI30bx-0zcwM5YKxmOjfIChzIKBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
